@@ -294,6 +294,7 @@ Applications and command-line tools to run, grouped by task.
 - [dicomviewer](https://github.com/ayselafsar/dicomviewer) - Nextcloud app for viewing DICOM files, built on the OHIF Viewer.
 - [dwv-react](https://github.com/ivmartel/dwv-react) - Medical viewer using DWV and [React](https://react.dev/).
 - [OHIF Viewer](https://github.com/OHIF/Viewers) - Zero-footprint, extensible web viewer from the [Open Health Imaging Foundation](https://ohif.org/) that works with DICOMweb archives ([demo](https://viewer.ohif.org/)).
+- [Quiz Radiologia](https://github.com/salvatorepaolo/radio-quiz-open) - Web-based viewer that opens local DICOM files and folders without uploading them, with multiplanar reconstruction, 3D volume rendering and whole slide images, part of an open-source radiology teaching platform ([demo](https://radio-quiz.it/client/)).
 - [Slim](https://github.com/ImagingDataCommons/slim) - Web viewer and annotation tool for DICOM whole slide microscopy images served over DICOMweb.
 - [Stone Web Viewer](https://github.com/jodogne/mirror-orthanc-stone) - WebAssembly viewer from the Orthanc project for studies stored in Orthanc or on any DICOMweb server.
 - [VolView](https://github.com/Kitware/VolView) - Web-based radiological viewer built with [Vue.js](https://vuejs.org/) and [VTK.js](https://github.com/Kitware/vtk-js) ([demo](https://volview.kitware.app/)).
