@@ -284,6 +284,7 @@ Applications and command-line tools to run, grouped by task.
 - [FSLeyes](https://github.com/pauldmccarthy/fsleyes) - Cross-platform viewer for NIfTI and DICOM images, from the FSL neuroimaging suite.
 - [Horos](https://github.com/horosproject/horos) - macOS viewer based on OsiriX, with PACS query and retrieve, MPR, volume rendering and plugins.
 - [InVesalius](https://github.com/invesalius/invesalius3) - Reconstructs 3D surfaces from CT and MRI DICOM series, with segmentation, STL export and neuronavigation.
+- [IsiX DICOM Viewer](https://github.com/ThalesMMS/IsiX-DICOM-Viewer-macOS) - macOS viewer forked from Horos, with PACS and DICOMweb query and retrieve, MPR, volume rendering and support for Horos and OsiriX plugins.
 - [MRIcroGL](https://github.com/rordenlab/MRIcroGL) - Cross-platform volume renderer for DICOM, NIfTI and other voxel formats, with a drag-and-drop interface and Python scripting.
 - [Weasis](https://github.com/nroduit/Weasis) - Multipurpose standalone and web-based DICOM viewer with a modular architecture.
 
@@ -293,6 +294,7 @@ Applications and command-line tools to run, grouped by task.
 - [dicomviewer](https://github.com/ayselafsar/dicomviewer) - Nextcloud app for viewing DICOM files, built on the OHIF Viewer.
 - [dwv-react](https://github.com/ivmartel/dwv-react) - Medical viewer using DWV and [React](https://react.dev/).
 - [OHIF Viewer](https://github.com/OHIF/Viewers) - Zero-footprint, extensible web viewer from the [Open Health Imaging Foundation](https://ohif.org/) that works with DICOMweb archives ([demo](https://viewer.ohif.org/)).
+- [Quiz Radiologia](https://github.com/salvatorepaolo/radio-quiz-open) - Web-based viewer from a radiology teaching platform that opens local DICOM files and folders without uploading them, with MPR, 3D volume rendering and whole slide images ([demo](https://radio-quiz.it/client/)).
 - [Slim](https://github.com/ImagingDataCommons/slim) - Web viewer and annotation tool for DICOM whole slide microscopy images served over DICOMweb.
 - [Stone Web Viewer](https://github.com/jodogne/mirror-orthanc-stone) - WebAssembly viewer from the Orthanc project for studies stored in Orthanc or on any DICOMweb server.
 - [VolView](https://github.com/Kitware/VolView) - Web-based radiological viewer built with [Vue.js](https://vuejs.org/) and [VTK.js](https://github.com/Kitware/vtk-js) ([demo](https://volview.kitware.app/)).
