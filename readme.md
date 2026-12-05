@@ -83,6 +83,7 @@ DICOM files can carry protected health information in their tags, pixel data and
 - [MiniPACS Free DICOM Viewer](https://minipacs.net/free-dicom-viewer/) - Viewer that decodes JPEG, JPEG-LS, JPEG 2000, RLE and Deflated transfer syntaxes. Files are parsed locally and never uploaded.
 - [Ossidex DICOM Viewer](https://ossidex.com/dicom-viewer) - Viewer for DICOM files, folders and ZIP archives, and for single-file NIfTI, with 2D views, multiplanar and oblique reconstruction, and slab projections. Files are read locally and never uploaded.
 - [RadRobin](https://radrobin.com) - Client-side viewer with multiplanar and 3D rendering. Opens local files without uploading them, streams from DICOMweb servers, and reads and writes DICOM SR and SEG.
+- [Sinus3D DICOM Viewer](https://sinus3d.com/dicom-viewer) - Web-based viewer for CBCT, CT and MRI studies from files, folders or ZIP archives, with multiplanar views, panoramic and cephalometric reconstructions and measurements. Files are read locally and never uploaded.
 - [tresD DICOM](https://tresddicom.com) - CBCT viewer with volume rendering presets, panoramic and cephalometric reconstructions, airway views, T0/T1 superimposition and alignment of STL/PLY intraoral scans. Files never leave the computer.
 
 ## Learning Resources
