@@ -281,6 +281,7 @@ Applications and command-line tools to run, grouped by task.
 #### Desktop
 
 - [AlizaMS](https://github.com/AlizaMedicalImaging/AlizaMS) - Cross-platform DICOM viewer with 2D and 3D views, MPR and volume rendering.
+- [DICOM Viewer Pro](https://github.com/jamesg1992/dicom_viewer_pro) - Windows and Linux viewer with editable measurements, multi-viewport layouts, DICOMweb query and retrieve, and RT structure set overlays.
 - [dicom-nifti-viewer-vscode](https://github.com/theluckystrike/dicom-nifti-viewer-vscode) - VS Code extension that opens DICOM, DICOMDIR and NIfTI files with CT window presets, axial, coronal and sagittal views and a searchable tag table.
 - [FSLeyes](https://github.com/pauldmccarthy/fsleyes) - Cross-platform viewer for NIfTI and DICOM images, from the FSL neuroimaging suite.
 - [GRAPHY-Next](https://github.com/tatsunidas/GRAPHY-Next) - Cross-platform research DICOM workstation with 2D, MPR and 3D views, quantification, de-identification and plug-ins, also usable in a web browser.
