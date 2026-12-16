@@ -79,6 +79,7 @@ Free tools and services hosted online, with no installation or account. Their so
 DICOM files can carry protected health information in their tags, pixel data and filenames. Use de-identified data unless a tool processes files locally, and connect a hosted viewer to an institutional DICOMweb server only with your organization's approval.
 
 - [DICOM Library](https://www.dicomlibrary.com/) - Service for sharing DICOM studies by link, with sample studies by modality. It anonymizes a fixed set of tags in the browser before uploading, but not burned-in text or other tags.
+- [DICOM to 3D DICOM Viewer](https://dicomto3d.com/dicom-viewer) - Viewer for DICOM folders, ZIP archives and patient CD contents in three planes, with window presets, Hounsfield unit readout and the tag list, plus companion pages that de-identify DICOM files and convert them to NIfTI or JPG. Files are read locally and never uploaded.
 - [Medical Connections DICOM Server](https://www.dicomserver.co.uk/) - Public server for testing C-STORE, C-FIND, C-GET, C-MOVE and Modality Worklist, which accepts any AE title. Uploaded files are visible to all users and deleted weekly, and DIMSE traffic is not encrypted, so send only test data.
 - [MiniPACS Free DICOM Viewer](https://minipacs.net/free-dicom-viewer/) - Viewer that decodes JPEG, JPEG-LS, JPEG 2000, RLE and Deflated transfer syntaxes. Files are parsed locally and never uploaded.
 - [Ossidex DICOM Viewer](https://ossidex.com/dicom-viewer) - Viewer for DICOM files, folders and ZIP archives, and for single-file NIfTI, with 2D views, multiplanar and oblique reconstruction, and slab projections. Files are read locally and never uploaded.
@@ -283,6 +284,7 @@ Applications and command-line tools to run, grouped by task.
 - [DICOM Viewer Pro](https://github.com/jamesg1992/dicom_viewer_pro) - Windows and Linux viewer with editable measurements, multi-viewport layouts, DICOMweb query and retrieve, and RT structure set overlays.
 - [dicom-nifti-viewer-vscode](https://github.com/theluckystrike/dicom-nifti-viewer-vscode) - VS Code extension that opens DICOM, DICOMDIR and NIfTI files with CT window presets, axial, coronal and sagittal views and a searchable tag table.
 - [FSLeyes](https://github.com/pauldmccarthy/fsleyes) - Cross-platform viewer for NIfTI and DICOM images, from the FSL neuroimaging suite.
+- [GRAPHY-Next](https://github.com/tatsunidas/GRAPHY-Next) - Cross-platform research DICOM workstation with 2D, MPR and 3D views, quantification, de-identification and plug-ins, also usable in a web browser.
 - [Horos](https://github.com/horosproject/horos) - macOS viewer based on OsiriX, with PACS query and retrieve, MPR, volume rendering and plugins.
 - [InVesalius](https://github.com/invesalius/invesalius3) - Reconstructs 3D surfaces from CT and MRI DICOM series, with segmentation, STL export and neuronavigation.
 - [IsiX DICOM Viewer](https://github.com/ThalesMMS/IsiX-DICOM-Viewer-macOS) - macOS viewer forked from Horos, with PACS and DICOMweb query and retrieve, MPR, volume rendering and support for Horos and OsiriX plugins.
