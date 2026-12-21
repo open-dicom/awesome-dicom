@@ -87,6 +87,7 @@ DICOM files can carry protected health information in their tags, pixel data and
 - [RadRobin](https://radrobin.com) - Client-side viewer with multiplanar and 3D rendering. Opens local files without uploading them, streams from DICOMweb servers, and reads and writes DICOM SR and SEG.
 - [Sinus3D DICOM Viewer](https://sinus3d.com/dicom-viewer) - Web-based viewer for CBCT, CT and MRI studies from files, folders or ZIP archives, with multiplanar views, panoramic reconstructions, slab projections and distance measurements. Files are read locally and never uploaded.
 - [tresD DICOM](https://tresddicom.com) - CBCT viewer with volume rendering presets, panoramic and cephalometric reconstructions, airway views, T0/T1 superimposition and alignment of STL/PLY intraoral scans. Files never leave the computer.
+- [Utilvo DICOM Viewer](https://utilvo.com/medical-viewers/dicom-viewer-online) - Viewer for single-frame and multi-frame DICOM files with 16-bit Hounsfield windowing, LUT palettes, caliper measurements and tag inspection, plus companion pages for dental panoramic radiographs, NIfTI volumes and 12-lead ECGs. Files are read locally and never uploaded.
 
 ## Learning Resources
 
