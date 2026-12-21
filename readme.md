@@ -228,6 +228,7 @@ Applications and command-line tools to run, grouped by task.
 - [dicom-anonymizer](https://github.com/KitwareMedical/dicom-anonymizer) - Command-line tool that anonymizes DICOM files following the DICOM standard.
 - [Karnak](https://github.com/nroduit/karnak) - DICOM gateway that de-identifies or modifies the tags of studies in transit, configured through profiles in a web interface.
 - [RSNA Anonymizer](https://github.com/RSNA/anonymizer) - Desktop application that imports studies from local folders or a PACS, de-identifies them, and exports them to a DICOM node or AWS S3.
+- [dicom-dre](https://github.com/susom/dicom-dre) - Python package for de-identification for both DICOM metadata and burned-in pixel text.
 
 ### Dose Monitoring
 
