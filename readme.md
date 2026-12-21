@@ -226,6 +226,7 @@ Applications and command-line tools to run, grouped by task.
 - [deid](https://github.com/pydicom/deid) - Best-effort de-identification of medical images, driven by recipe files.
 - [dicognito](https://github.com/blairconrad/dicognito) - Replaces identifying attributes with realistic fake values, consistently across all the files of a study.
 - [dicom-anonymizer](https://github.com/KitwareMedical/dicom-anonymizer) - Command-line tool that anonymizes DICOM files following the DICOM standard.
+- [dicom-dre](https://github.com/susom/dicom-dre) - Python tool that de-identifies DICOM metadata and blanks burned-in text from pixel data, using regions mapped per scanner model rather than OCR.
 - [Karnak](https://github.com/nroduit/karnak) - DICOM gateway that de-identifies or modifies the tags of studies in transit, configured through profiles in a web interface.
 - [RSNA Anonymizer](https://github.com/RSNA/anonymizer) - Desktop application that imports studies from local folders or a PACS, de-identifies them, and exports them to a DICOM node or AWS S3.
 
