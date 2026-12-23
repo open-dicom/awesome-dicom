@@ -5,3 +5,4 @@
 #
 # One repository per line: the owner/name slug, then the reason.
 cornerstonejs/dicomParser  Stable parser that Cornerstone3D depends on, with about 285k weekly npm downloads in 2026-11.
+bjw34032/oro.dicom  Long-standing DICOM reader for R that CRAN packages such as coreCT, dti, oro.pet, RadOnc, RIA and visualFields depend on, per GitHub's CRAN mirror in 2026-12.
