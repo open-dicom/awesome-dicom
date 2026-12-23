@@ -196,6 +196,7 @@ Packages to use in your own code, grouped by language.
 ### R
 
 - [divest](https://github.com/jonclayden/divest) - Sorts DICOM files and converts them to NIfTI-compatible images with their metadata, using dcm2niix.
+- [oro.dicom](https://github.com/bjw34032/oro.dicom) - Reads DICOM headers and pixel data, and converts series to NIfTI or ANALYZE volumes.
 
 ### Rust
 
