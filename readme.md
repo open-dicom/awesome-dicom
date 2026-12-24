@@ -300,6 +300,7 @@ Applications and command-line tools to run, grouped by task.
 - [bluelight](https://github.com/cylab-tw/bluelight) - Lightweight browser-based DICOM viewer that runs as a single-page application on any HTTP server, with plugins for MPR, MIP, volume rendering and DICOM SEG editing.
 - [dicomviewer](https://github.com/ayselafsar/dicomviewer) - Nextcloud app for viewing DICOM files, built on the OHIF Viewer.
 - [dwv-react](https://github.com/ivmartel/dwv-react) - Medical viewer using DWV and [React](https://react.dev/).
+- [Odonto3D](https://github.com/mborille/odonto3d) - Browser-based viewer for dental CBCT that opens DICOM ZIP archives and folders without uploading them, with synchronized axial, coronal and sagittal slices and 3D volume rendering ([demo](https://mborille.github.io/odonto3d/en/)).
 - [OHIF Viewer](https://github.com/OHIF/Viewers) - Zero-footprint, extensible web viewer from the [Open Health Imaging Foundation](https://ohif.org/) that works with DICOMweb archives ([demo](https://viewer.ohif.org/)).
 - [Quiz Radiologia](https://github.com/salvatorepaolo/radio-quiz-open) - Web-based viewer from a radiology teaching platform that opens local DICOM files and folders without uploading them, with MPR, 3D volume rendering and whole slide images ([demo](https://radio-quiz.it/client/)).
 - [Slim](https://github.com/ImagingDataCommons/slim) - Web viewer and annotation tool for DICOM whole slide microscopy images served over DICOMweb.
