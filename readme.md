@@ -71,6 +71,7 @@ The [DICOM Standard](https://www.dicomstandard.org/) defines the formats for med
 - [Pseudo-PHI-DICOM-Data](https://www.cancerimagingarchive.net/collection/pseudo-phi-dicom-data/) - CT, MR, PET and X-ray images with synthetic PHI in standard and private tags, for evaluating de-identification tools. Access: open.
 - [pydicom-data](https://github.com/pydicom/pydicom-data) - Test files used by pydicom's test suite. Access: open.
 - [Rubo DICOM samples](https://www.rubomedical.com/dicom_files/) - Small X-ray angiography, fluoroscopy, ultrasound and MRI samples, encoded with lossy JPEG, RLE or no compression, including a palette color image. Access: open.
+- [DICOM slice-order phantom](https://github.com/dsm5e/dicom-slice-order-phantom) - A synthetic series of 33 CT slices with filenames in reverse spatial order and reference values for checking image positions and spacing. Access: open.
 
 ## Hosted Tools
 
