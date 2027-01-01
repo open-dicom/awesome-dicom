@@ -13,7 +13,7 @@ New and small projects are welcome. A library or tool can be added if it:
 - Has a README or repository page that explains how to install and use it, or links to documentation that does.
 - Is maintained, or is stable and still works.
 
-Datasets, Learning Resources and Hosted Tools need to be about DICOM and currently available. Related Lists are curated lists in neighboring fields that are useful to people working with DICOM and have added entries in the last two years.
+Datasets, Learning Resources and Hosted Tools need to be about DICOM and currently available. Related Lists are curated lists in neighboring fields that are useful to people working with DICOM and have added entries in the last two years. A general viewer or tool counts when DICOM is one of its main, well-supported formats.
 
 If you are affiliated with what you are adding, say so in the pull request description.
 
